@@ -84,8 +84,8 @@ footer {
     font-size: 1rem;
     color: #f8f9fa;
 }
-#output-area #pesan-1 { color: #fff; font-weight: 600; }
-#output-area #pesan-2 { color: #dfe6ef; }
+#output-area #pesan-1 { color: #000000; font-weight: 600; }
+#output-area #pesan-2 { color: #000000; }
 
 /* Accessibility focus */
 a:focus, button:focus, input:focus {
