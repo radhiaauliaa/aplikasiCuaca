@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Tentang Saya</title>
+    <link rel="icon" href="/img/cuaca.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    {{>header}}
+
+    <section class="py-5">
+        <div class="container">
+        <h2 class="mb-4">Tentang Saya</h2>
+        <div class="card shadow-sm border-0">
+            <div class="row g-0 align-items-center">
+            <div class="col-md-5 text-center p-4">
+                <img src="/img/photo.jpg" alt="Foto Profil" class="img-fluid rounded portrait">
+            </div>
+            <div class="col-md-7 p-4">
+                <h1 class="display-6">Halo! Aku {{nama}}.</h1>
+                <p class="text-muted fst-italic">Mahasiswa</p>
+                <hr>
+                <p>Saya seorang mahasiswa yang tertarik pada bidang pengembangan web dan jaringan. Aplikasi ini merupakan hasil pembelajaran saya dalam membuat web dinamis menggunakan Node.js, Express, dan API.</p>
+
+                <h5>Profil Singkat</h5>
+                <ul>
+                <li><strong>Nama:</strong> Radhia Aulia Nisa</li>
+                <li><strong>Pendidikan:</strong> Mahasiswa Teknik Informatika</li>
+                <li><strong>Bidang Keahlian:</strong> Web Development, Networking, Mobile Development</li>
+                <li><strong>Hobi:</strong> Membaca dan eksplorasi teknologi baru</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    {{>footer}}
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
